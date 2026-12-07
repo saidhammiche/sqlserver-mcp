@@ -1,0 +1,67 @@
+{
+  "energie": {
+    "basisJahr": 2022,
+    "ziel": null,
+    "co2": 0,
+    "preis": 0
+  },
+  "co2": {
+    "faktoren": {}
+  },
+  "standort": {
+    "lat": 51.269257,
+    "lon": 6.5099337,
+    "quelle": "OpenStreetMap (Adresssuche)"
+  },
+  "instandhaltung": {
+    "eskalationTage": [
+      5,
+      14,
+      30
+    ],
+    "eskalationAn": {
+      "1": [],
+      "2": [
+        "admin"
+      ],
+      "3": [
+        "admin"
+      ]
+    },
+    "berichtAn": [
+      "admin"
+    ],
+    "betriebszeit": {
+      "P1": {
+        "schichten": 2,
+        "tage": 5,
+        "stundenJeSchicht": 8
+      },
+      "P2": {
+        "schichten": 2,
+        "tage": 5,
+        "stundenJeSchicht": 8
+      },
+      "UB": {
+        "schichten": 2,
+        "tage": 5,
+        "stundenJeSchicht": 8
+      },
+      "ME": {
+        "schichten": 2,
+        "tage": 5,
+        "stundenJeSchicht": 8
+      }
+    },
+    "wertJeTonne": null
+  },
+  "schichtziele": {
+    "frueh": {},
+    "spaet": {},
+    "nacht": {}
+  },
+  "stillstandMin": 30,
+  "schichtBericht": {
+    "an": []
+  }
+}

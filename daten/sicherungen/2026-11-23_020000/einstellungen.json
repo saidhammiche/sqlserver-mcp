@@ -1,0 +1,35 @@
+{
+  "energie": {
+    "basisJahr": 2025,
+    "ziel": null,
+    "co2": 0,
+    "preis": 0
+  },
+  "co2": {
+    "faktoren": {}
+  },
+  "standort": {
+    "lat": 51.269257,
+    "lon": 6.5099337,
+    "quelle": "OpenStreetMap (Adresssuche)"
+  },
+  "instandhaltung": {
+    "eskalationTage": [
+      5,
+      14,
+      30
+    ],
+    "eskalationAn": {
+      "1": [],
+      "2": [
+        "admin"
+      ],
+      "3": [
+        "admin"
+      ]
+    },
+    "berichtAn": [
+      "admin"
+    ]
+  }
+}

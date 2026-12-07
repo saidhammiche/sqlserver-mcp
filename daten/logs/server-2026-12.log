@@ -1,0 +1,495 @@
+2026-12-01T02:00:00.080Z LOG   [Sicherung] 2026-12-01_020000: instandhaltung.json, benutzer.json, massnahmen.json, einstellungen.json, anlagen.json, wartung.json, zaehler.json, papierkorb.json, aenderungen.log
+2026-12-01T07:52:38.210Z LOG   ============================================================
+2026-12-01T07:52:38.210Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T07:52:38.210Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T07:52:38.211Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T07:52:38.211Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T07:52:38.211Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T07:52:38.211Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T07:52:38.212Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T07:52:38.212Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T07:52:38.212Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T07:52:38.212Z LOG   ============================================================
+2026-12-01T08:10:17.836Z LOG   ============================================================
+2026-12-01T08:10:17.837Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T08:10:17.837Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T08:10:17.837Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T08:10:17.837Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T08:10:17.838Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T08:10:17.838Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T08:10:17.838Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T08:10:17.839Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T08:10:17.839Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T08:10:17.839Z LOG   ============================================================
+2026-12-01T08:33:14.563Z LOG   ============================================================
+2026-12-01T08:33:14.564Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T08:33:14.564Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T08:33:14.564Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T08:33:14.564Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T08:33:14.565Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T08:33:14.565Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T08:33:14.565Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T08:33:14.566Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T08:33:14.566Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T08:33:14.566Z LOG   ============================================================
+2026-12-01T09:15:27.996Z LOG   ============================================================
+2026-12-01T09:15:28.000Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T09:15:28.001Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T09:15:28.017Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T09:15:28.017Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T09:15:28.023Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T09:15:28.024Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T09:15:28.025Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T09:15:28.036Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T09:15:28.037Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T09:15:28.039Z LOG   ============================================================
+2026-12-01T13:10:32.188Z LOG   ============================================================
+2026-12-01T13:10:32.189Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T13:10:32.189Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T13:10:32.190Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T13:10:32.190Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T13:10:32.190Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T13:10:32.191Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T13:10:32.191Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T13:10:32.192Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T13:10:32.192Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T13:10:32.192Z LOG   ============================================================
+2026-12-01T13:21:31.565Z LOG   ============================================================
+2026-12-01T13:21:31.566Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T13:21:31.566Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T13:21:31.567Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T13:21:31.567Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T13:21:31.568Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T13:21:31.568Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T13:21:31.568Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T13:21:31.569Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T13:21:31.569Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T13:21:31.570Z LOG   ============================================================
+2026-12-01T13:31:25.169Z LOG   ============================================================
+2026-12-01T13:31:25.171Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T13:31:25.171Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T13:31:25.171Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T13:31:25.171Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T13:31:25.171Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T13:31:25.172Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T13:31:25.172Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T13:31:25.172Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T13:31:25.172Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T13:31:25.172Z LOG   ============================================================
+2026-12-01T13:37:45.062Z LOG   ============================================================
+2026-12-01T13:37:45.063Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T13:37:45.063Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T13:37:45.064Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T13:37:45.064Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T13:37:45.064Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T13:37:45.065Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T13:37:45.065Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T13:37:45.065Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T13:37:45.066Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T13:37:45.066Z LOG   ============================================================
+2026-12-01T14:40:18.718Z LOG   ============================================================
+2026-12-01T14:40:18.718Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T14:40:18.719Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T14:40:18.719Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T14:40:18.719Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T14:40:18.719Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T14:40:18.720Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T14:40:18.720Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T14:40:18.720Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T14:40:18.720Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T14:40:18.720Z LOG   ============================================================
+2026-12-01T14:53:20.623Z LOG   ============================================================
+2026-12-01T14:53:20.625Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-01T14:53:20.625Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-01T14:53:20.625Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-01T14:53:20.625Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-01T14:53:20.626Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-01T14:53:20.626Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-01T14:53:20.626Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-01T14:53:20.627Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-01T14:53:20.627Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-01T14:53:20.627Z LOG   ============================================================
+2026-12-02T02:00:00.105Z LOG   [Sicherung] 2026-12-02_020000: instandhaltung.json, benutzer.json, massnahmen.json, einstellungen.json, anlagen.json, wartung.json, zaehler.json, papierkorb.json, aenderungen.log
+2026-12-02T11:58:10.681Z LOG   ============================================================
+2026-12-02T11:58:10.682Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-02T11:58:10.682Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-02T11:58:10.683Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-02T11:58:10.683Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-02T11:58:10.683Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-02T11:58:10.684Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-02T11:58:10.684Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-02T11:58:10.685Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-02T11:58:10.685Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-02T11:58:10.685Z LOG   ============================================================
+2026-12-02T12:17:43.338Z LOG   ============================================================
+2026-12-02T12:17:43.338Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-02T12:17:43.338Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-02T12:17:43.339Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-02T12:17:43.339Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-02T12:17:43.340Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-02T12:17:43.340Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-02T12:17:43.340Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-02T12:17:43.341Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-02T12:17:43.341Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-02T12:17:43.342Z LOG   ============================================================
+2026-12-02T12:42:48.215Z LOG   ============================================================
+2026-12-02T12:42:48.216Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-02T12:42:48.216Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-02T12:42:48.217Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-02T12:42:48.217Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-02T12:42:48.217Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-02T12:42:48.218Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-02T12:42:48.218Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-02T12:42:48.218Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-02T12:42:48.219Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-02T12:42:48.219Z LOG   ============================================================
+2026-12-02T13:33:51.770Z LOG   ============================================================
+2026-12-02T13:33:51.771Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-02T13:33:51.772Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-02T13:33:51.772Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-02T13:33:51.772Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-02T13:33:51.773Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-02T13:33:51.773Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-02T13:33:51.774Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-02T13:33:51.775Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-02T13:33:51.775Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-02T13:33:51.775Z LOG   ============================================================
+2026-12-02T13:43:52.479Z LOG   ============================================================
+2026-12-02T13:43:52.480Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-02T13:43:52.480Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-02T13:43:52.480Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-02T13:43:52.480Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-02T13:43:52.480Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-02T13:43:52.481Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-02T13:43:52.481Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-02T13:43:52.481Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-02T13:43:52.481Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-02T13:43:52.481Z LOG   ============================================================
+2026-12-02T13:55:34.691Z LOG   ============================================================
+2026-12-02T13:55:34.692Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-02T13:55:34.692Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-02T13:55:34.692Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-02T13:55:34.693Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-02T13:55:34.693Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-02T13:55:34.693Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-02T13:55:34.693Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-02T13:55:34.694Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-02T13:55:34.694Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-02T13:55:34.694Z LOG   ============================================================
+2026-12-02T14:07:13.602Z LOG   ============================================================
+2026-12-02T14:07:13.603Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-02T14:07:13.603Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-02T14:07:13.603Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-02T14:07:13.604Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-02T14:07:13.604Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-02T14:07:13.604Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-02T14:07:13.604Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-02T14:07:13.605Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-02T14:07:13.605Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-02T14:07:13.605Z LOG   ============================================================
+2026-12-02T14:14:14.860Z ERROR [KI claude] 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Chd3B6pTsBspgdmcJCRHq"}
+2026-12-02T14:14:14.860Z ERROR [KI] 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Chd3B6pTsBspgdmcJCRHq"}
+2026-12-02T14:18:10.753Z LOG   ============================================================
+2026-12-02T14:18:10.754Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-02T14:18:10.754Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-02T14:18:10.754Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-02T14:18:10.755Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-02T14:18:10.755Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-02T14:18:10.755Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-02T14:18:10.755Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-02T14:18:10.756Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-02T14:18:10.756Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-02T14:18:10.756Z LOG   ============================================================
+2026-12-03T02:00:00.066Z LOG   [Sicherung] 2026-12-03_020000: instandhaltung.json, benutzer.json, massnahmen.json, einstellungen.json, anlagen.json, wartung.json, zaehler.json, papierkorb.json, aenderungen.log
+2026-12-03T07:54:39.551Z LOG   ============================================================
+2026-12-03T07:54:39.551Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-03T07:54:39.551Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T07:54:39.551Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T07:54:39.552Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T07:54:39.552Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T07:54:39.552Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T07:54:39.552Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T07:54:39.553Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T07:54:39.553Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T07:54:39.553Z LOG   ============================================================
+2026-12-03T08:15:31.253Z LOG   ============================================================
+2026-12-03T08:15:31.254Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-03T08:15:31.254Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T08:15:31.254Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T08:15:31.255Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T08:15:31.256Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T08:15:31.256Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T08:15:31.257Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T08:15:31.258Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T08:15:31.258Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T08:15:31.258Z LOG   ============================================================
+2026-12-03T08:51:30.966Z LOG   ============================================================
+2026-12-03T08:51:30.967Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-03T08:51:30.968Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T08:51:30.969Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T08:51:30.969Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T08:51:30.969Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T08:51:30.969Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T08:51:30.970Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T08:51:30.970Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T08:51:30.970Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T08:51:30.970Z LOG   ============================================================
+2026-12-03T09:26:23.870Z LOG   ============================================================
+2026-12-03T09:26:23.870Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-03T09:26:23.870Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T09:26:23.871Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T09:26:23.871Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T09:26:23.871Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T09:26:23.872Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T09:26:23.872Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T09:26:23.872Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T09:26:23.873Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T09:26:23.873Z LOG   ============================================================
+2026-12-03T09:34:47.241Z ERROR [KI claude] 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CheZfzw3Tk8qm4VLqyCTj"}
+2026-12-03T09:34:47.241Z ERROR [KI] 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CheZfzw3Tk8qm4VLqyCTj"}
+2026-12-03T09:35:12.975Z ERROR [KI claude] 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CheZhuK24GMobWukoNjtS"}
+2026-12-03T09:35:12.975Z ERROR [KI] 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CheZhuK24GMobWukoNjtS"}
+2026-12-03T10:16:32.959Z LOG   ============================================================
+2026-12-03T10:16:32.959Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-03T10:16:32.960Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T10:16:32.960Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T10:16:32.960Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T10:16:32.961Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T10:16:32.961Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T10:16:32.961Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T10:16:32.961Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T10:16:32.962Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T10:16:32.962Z LOG   ============================================================
+2026-12-03T10:40:06.908Z LOG   ============================================================
+2026-12-03T10:40:06.910Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-03T10:40:06.910Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T10:40:06.919Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T10:40:06.919Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T10:40:06.921Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T10:40:06.922Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T10:40:06.922Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T10:40:06.923Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T10:40:06.929Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T10:40:06.930Z LOG   ============================================================
+2026-12-03T10:57:40.025Z LOG   ============================================================
+2026-12-03T10:57:40.025Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-03T10:57:40.026Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T10:57:40.026Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T10:57:40.026Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T10:57:40.027Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T10:57:40.027Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T10:57:40.028Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T10:57:40.028Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T10:57:40.029Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T10:57:40.029Z LOG   ============================================================
+2026-12-03T11:04:38.735Z LOG   ============================================================
+2026-12-03T11:04:38.736Z LOG    MRS Produktion 4.0.0 läuft: http://185.80.92.91:3020
+2026-12-03T11:04:38.736Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T11:04:38.736Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T11:04:38.737Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T11:04:38.737Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T11:04:38.738Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T11:04:38.738Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T11:04:38.738Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T11:04:38.738Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T11:04:38.739Z LOG   ============================================================
+2026-12-03T12:01:39.259Z LOG   ============================================================
+2026-12-03T12:01:39.263Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-03T12:01:39.264Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T12:01:39.264Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T12:01:39.264Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T12:01:39.265Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T12:01:39.266Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T12:01:39.266Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T12:01:39.267Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T12:01:39.267Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T12:01:39.268Z LOG   ============================================================
+2026-12-03T12:27:43.033Z LOG   ============================================================
+2026-12-03T12:27:43.033Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-03T12:27:43.034Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T12:27:43.034Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T12:27:43.034Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T12:27:43.034Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T12:27:43.034Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T12:27:43.035Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T12:27:43.035Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T12:27:43.035Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T12:27:43.035Z LOG   ============================================================
+2026-12-03T13:21:20.289Z LOG   ============================================================
+2026-12-03T13:21:20.290Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-03T13:21:20.290Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T13:21:20.291Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T13:21:20.291Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T13:21:20.291Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T13:21:20.292Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T13:21:20.292Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T13:21:20.293Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T13:21:20.293Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T13:21:20.293Z LOG   ============================================================
+2026-12-03T14:16:16.681Z LOG   ============================================================
+2026-12-03T14:16:16.682Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-03T14:16:16.682Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T14:16:16.683Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T14:16:16.683Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T14:16:16.683Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T14:16:16.684Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T14:16:16.684Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T14:16:16.684Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T14:16:16.684Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T14:16:16.684Z LOG   ============================================================
+2026-12-03T14:34:46.203Z LOG   ============================================================
+2026-12-03T14:34:46.204Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-03T14:34:46.204Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-03T14:34:46.204Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-03T14:34:46.204Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-03T14:34:46.205Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-03T14:34:46.205Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-03T14:34:46.205Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-03T14:34:46.206Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-03T14:34:46.206Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-03T14:34:46.206Z LOG   ============================================================
+2026-12-04T02:00:00.199Z LOG   [Sicherung] 2026-12-04_020000: instandhaltung.json, benutzer.json, massnahmen.json, einstellungen.json, anlagen.json, wartung.json, zaehler.json, papierkorb.json, aenderungen.log
+2026-12-04T07:58:23.690Z LOG   ============================================================
+2026-12-04T07:58:23.691Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-04T07:58:23.691Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-04T07:58:23.692Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-04T07:58:23.692Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-04T07:58:23.693Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-04T07:58:23.694Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-04T07:58:23.694Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-04T07:58:23.694Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-04T07:58:23.694Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-04T07:58:23.694Z LOG   ============================================================
+2026-12-04T09:13:18.068Z LOG   ============================================================
+2026-12-04T09:13:18.069Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-04T09:13:18.069Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-04T09:13:18.069Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-04T09:13:18.069Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-04T09:13:18.069Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-04T09:13:18.070Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-04T09:13:18.070Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-04T09:13:18.070Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-04T09:13:18.070Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-04T09:13:18.070Z LOG   ============================================================
+2026-12-04T14:24:49.003Z LOG   ============================================================
+2026-12-04T14:24:49.004Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-04T14:24:49.004Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-04T14:24:49.004Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-04T14:24:49.004Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-04T14:24:49.005Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-04T14:24:49.005Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-04T14:24:49.005Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-04T14:24:49.005Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-04T14:24:49.006Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-04T14:24:49.006Z LOG   ============================================================
+2026-12-05T02:00:00.046Z LOG   [Sicherung] 2026-12-05_020000: instandhaltung.json, benutzer.json, massnahmen.json, einstellungen.json, anlagen.json, wartung.json, zaehler.json, papierkorb.json, aenderungen.log
+2026-12-06T02:00:00.042Z LOG   [Sicherung] 2026-12-06_020000: instandhaltung.json, benutzer.json, massnahmen.json, einstellungen.json, anlagen.json, wartung.json, zaehler.json, papierkorb.json, aenderungen.log
+2026-12-07T02:00:00.032Z LOG   [Sicherung] 2026-12-07_020000: instandhaltung.json, benutzer.json, massnahmen.json, einstellungen.json, anlagen.json, wartung.json, zaehler.json, papierkorb.json, aenderungen.log
+2026-12-07T08:02:12.516Z LOG   ============================================================
+2026-12-07T08:02:12.587Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-07T08:02:12.587Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-07T08:02:12.588Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-07T08:02:12.588Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-07T08:02:12.588Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-07T08:02:12.588Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-07T08:02:12.589Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-07T08:02:12.589Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-07T08:02:12.589Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-07T08:02:12.589Z LOG   ============================================================
+2026-12-07T08:54:17.515Z LOG   ============================================================
+2026-12-07T08:54:17.517Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-07T08:54:17.517Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-07T08:54:17.517Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-07T08:54:17.518Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-07T08:54:17.518Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-07T08:54:17.524Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-07T08:54:17.524Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-07T08:54:17.525Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-07T08:54:17.525Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-07T08:54:17.526Z LOG   ============================================================
+2026-12-07T09:15:41.517Z LOG   ============================================================
+2026-12-07T09:15:41.537Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-07T09:15:41.537Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-07T09:15:41.538Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-07T09:15:41.538Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-07T09:15:41.543Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-07T09:15:41.543Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-07T09:15:41.543Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-07T09:15:41.544Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-07T09:15:41.544Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-07T09:15:41.544Z LOG   ============================================================
+2026-12-07T09:45:14.867Z ERROR [Fehler] GET /api/produktion/live: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T10:16:58.792Z ERROR [DB] Systemprüfung: keine Antwort nach 15 s
+2026-12-07T10:37:19.503Z ERROR [Fehler] GET /api/produktion/live: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T10:37:38.193Z ERROR [Fehler] GET /api/produktion/ausfaelle: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T10:53:03.546Z ERROR [Fehler] GET /api/produktion/live: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T11:16:23.151Z ERROR [DB] Systemprüfung: keine Antwort nach 15 s
+2026-12-07T11:35:34.139Z ERROR [Fehler] GET /api/produktion/live: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T11:36:03.939Z ERROR [Fehler] GET /api/produktion/live: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T11:36:32.923Z ERROR [Fehler] GET /api/produktion/monatstonnen: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T11:36:32.925Z ERROR [Fehler] GET /api/kosten: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T11:36:32.925Z ERROR [Fehler] GET /api/produktion/material: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T11:37:11.366Z ERROR [Fehler] GET /api/produktion/live: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T11:40:53.341Z ERROR [Fehler] GET /api/produktion/live: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T12:20:28.629Z LOG   ============================================================
+2026-12-07T12:20:28.701Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-07T12:20:28.712Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-07T12:20:28.716Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-07T12:20:28.720Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-07T12:20:28.751Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-07T12:20:28.755Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-07T12:20:28.757Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-07T12:20:28.784Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-07T12:20:28.791Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-07T12:20:28.797Z LOG   ============================================================
+2026-12-07T12:23:27.900Z ERROR [DB] Keine Verbindung (sql.managee.de:1433/MRS_BI): Failed to connect to sql.managee.de:1433 - Could not connect (sequence)
+2026-12-07T12:23:27.904Z ERROR [DB] Systemprüfung: Keine Verbindung zur Datenbank. Bitte den Administrator informieren.
+2026-12-07T12:23:28.217Z ERROR [DB] Keine Verbindung (sql.managee.de:1433/MRS_BI): Failed to connect to sql.managee.de:1433 - Could not connect (sequence)
+2026-12-07T12:23:28.236Z ERROR [DB] Keine Verbindung (sql.managee.de:1433/MRS_BI): Failed to connect to sql.managee.de:1433 - Could not connect (sequence)
+2026-12-07T12:47:50.323Z LOG   ============================================================
+2026-12-07T12:47:50.325Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-07T12:47:50.328Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-07T12:47:50.342Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-07T12:47:50.364Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-07T12:47:50.396Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-07T12:47:50.417Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-07T12:47:50.438Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-07T12:47:50.460Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-07T12:47:50.476Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-07T12:47:50.496Z LOG   ============================================================
+2026-12-07T13:16:38.522Z LOG   ============================================================
+2026-12-07T13:16:38.640Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-07T13:16:38.640Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-07T13:16:38.640Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-07T13:16:38.640Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-07T13:16:38.643Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-07T13:16:38.644Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-07T13:16:38.644Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-07T13:16:38.644Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-07T13:16:38.645Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-07T13:16:38.645Z LOG   ============================================================
+2026-12-07T13:29:00.291Z ERROR [Fehler] GET /api/produktion/live: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T13:38:13.568Z LOG   ============================================================
+2026-12-07T13:38:13.573Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-07T13:38:13.574Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-07T13:38:13.574Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-07T13:38:13.575Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-07T13:38:13.576Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-07T13:38:13.577Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-07T13:38:13.578Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-07T13:38:13.580Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-07T13:38:13.583Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-07T13:38:13.584Z LOG   ============================================================
+2026-12-07T13:46:44.730Z ERROR [Fehler] GET /api/produktion/ausfaelle: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T13:46:45.013Z ERROR [Fehler] GET /api/produktion/stillstaende: Failed to connect to sql.managee.de:1433 in 15000ms
+2026-12-07T15:09:45.970Z LOG   ============================================================
+2026-12-07T15:09:45.972Z LOG    MRS Produktion 4.0.0 läuft: http://localhost:3020
+2026-12-07T15:09:45.972Z LOG    Datenbank: sql.managee.de:1433/MRS_BI
+2026-12-07T15:09:45.973Z LOG    KI-Assistent: aktiv – Claude (Anthropic) (claude-sonnet-5-5)
+2026-12-07T15:09:45.973Z LOG    Bearbeiten: AKTIV für Rollen Bearbeiter/Admin (alle Tabellen mit Primärschlüssel) – Protokoll: aenderungen.log
+2026-12-07T15:09:45.973Z LOG    Anmeldung: aktiv (1 Benutzer)
+2026-12-07T15:09:45.974Z LOG    Im Netzwerk erreichbar (0.0.0.0), Anmeldung erforderlich
+2026-12-07T15:09:45.974Z LOG    Sicherungen: /app/daten/sicherungen (täglich 2:00 Uhr, 30 behalten)
+2026-12-07T15:09:45.975Z LOG    Protokoll: /app/daten/logs/server-2026-12.log
+2026-12-07T15:09:45.975Z LOG    E-Mail: nicht eingerichtet (SMTP_HOST in .env)
+2026-12-07T15:09:45.975Z LOG   ============================================================

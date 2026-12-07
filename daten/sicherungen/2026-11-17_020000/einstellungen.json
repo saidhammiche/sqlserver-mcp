@@ -1,0 +1,11 @@
+{
+  "energie": {
+    "basisJahr": 2024,
+    "ziel": 6,
+    "co2": 0,
+    "preis": 0
+  },
+  "co2": {
+    "faktoren": {}
+  }
+}
